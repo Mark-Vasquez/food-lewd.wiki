@@ -1,6 +1,14 @@
-Welcome to the food-lewd wiki!
+`users`
 
-
+| Column Name     | Data Type   | Details          |
+|-----------------|-------------|------------------|
+| id              | integer     | primary key      |
+| username        | string(40)  | not null, unique |
+| email           | string(255) | not null, unique |
+| hashed_password | string(255) | not null         |
+| profile_img     | text        | not null         |
+| created_at      | timestamp   | not null         |
+| updated_at      | timestamp   | not null         |
 
 
 
