@@ -21,7 +21,6 @@
 | id          | integer     | primary key           |
 | img         | string(255) | not null              |
 | user_id     | integer     | not null, foreign key |
-| mimetype    | string(255) | not null              |
 | caption     | string(200) |                       |
 | created_at  | timestamp   | not null              |
 | updated_at  | timestamp   | not null              |
