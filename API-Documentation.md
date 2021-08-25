@@ -1,6 +1,6 @@
 ## Food Images
 - Create an image by a specific user
-  - `POST /api/images/<int:user_id>`
+  - `POST /api/images/user/<int:user_id>`
 - View all recent images by all users
   - `GET /api/images`
 - View all images by a specific user
