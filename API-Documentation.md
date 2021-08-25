@@ -27,3 +27,13 @@
   - `GET /api/likes/images/<int:image_id>`
 - Undo a like by a specific user on a specific photo
   - `DELETE /api/likes/<int:likes_id>`
+
+## Follows
+- Create a follow from one user profile to another
+  - `POST /api/follows/<int:follower_id>/<int:following_id>`
+- View all followings of a user
+  - `GET /api/follows/<int:follower_id>`
+- View all followers of a user (query for this specific user's following_id)
+  - `GET /api/follows/<int:following_id>`
+- Delete a follow from one user profile to another
+  - `DELETE` /api/follows/<int:follows_id>`
