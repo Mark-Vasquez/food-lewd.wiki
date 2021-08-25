@@ -4,11 +4,11 @@
 - View all recent images by all users
   - `GET /api/images`
 - View all images by a specific user
-  - `GET /api/images/<int:userid>`
+  - `GET /api/images/user/<int:userid>`
 - View a specific image by a specific user
-  - `GET /api/images/<int:image_id>/<int:userid>`
+  - `GET /api/images/<int:image_id>`
 - Delete specific image by a specific user
-  - `DELETE /api/images/<int:image_id>/<int:userid>`
+  - `DELETE /api/images/<int:image_id>`
 
 ## Comments
 - Post a comment by a specific user on a specific photo
