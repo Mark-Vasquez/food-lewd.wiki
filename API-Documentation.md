@@ -36,4 +36,4 @@
 - View all followers of a user (query for this specific user's following_id)
   - `GET /api/follows/<int:following_id>`
 - Delete a follow from one user profile to another
-  - `DELETE` /api/follows/<int:follows_id>`
+  - `DELETE /api/follows/<int:follows_id>`
