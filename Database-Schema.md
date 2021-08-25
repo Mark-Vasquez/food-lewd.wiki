@@ -6,7 +6,7 @@
 | username        | string(40)  | not null, unique |
 | email           | string(255) | not null, unique |
 | hashed_password | string(255) | not null         |
-| profile_img     | string(255  | not null         |
+| profile_img     | string(255) | not null         |
 | created_at      | timestamp   | not null         |
 | updated_at      | timestamp   | not null         |
 * `user` has many `images`
