@@ -6,7 +6,7 @@
 
 **Viewing Food Images**
 - As a user, I want to be able to view all the food images I posted on my profile page and home feed
-  - When I'm on the `/profile` route I can see a collection of all my posted images
+  - [x] When I'm on the `/profile` route I can see a collection of all my posted images
   - [x] When I'm on `/images` route I can see my recently posted images mixed in with the images of people I follow
 
 **Deleting Food Images**
