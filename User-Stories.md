@@ -12,8 +12,8 @@
 
 **Deleting Food Images**
 - As a user, I want to be able to delete any of the food images I posted on the website
-  - When I'm on the `/profile` page, there is a delete button next to the photo.
-  - When I'm on the `/images` route, If I am the user that submitted the specific photo, a delete button will show
+  - [x] When I'm on the `/profile` page, there is a delete button next to the photo.
+  - [x] When I'm on the `/images` route, If I am the user that submitted the specific photo, a delete button will show
 
 ## Comments
 
