@@ -7,8 +7,8 @@
 | email           | string(255) | not null, unique |
 | hashed_password | string(255) | not null         |
 | profile_img     | string(255) | not null         |
-| created_at      | timestamp   | not null         |
-| updated_at      | timestamp   | not null         |
+| created_at      | datetime    | not null         |
+| updated_at      | datetime    | not null         |
 * `user` has many `images`
 * `user` has many `comments`
 * `user` has many `likes`
@@ -22,23 +22,22 @@
 | img         | string(255) | not null              |
 | user_id     | integer     | not null, foreign key |
 | caption     | string(200) |                       |
-| created_at  | timestamp   | not null              |
-| updated_at  | timestamp   | not null              |
+| created_at  | datetime    | not null              |
+| updated_at  | datetime    | not null              |
 * `image` has many `likes`
 * `image` has many `comments`
 * `image` belongs to one `user_id` 
 
 ## `comments` 
 
-| Column Name | Data Type   | Details               |
-|-------------|-------------|-----------------------|
-| id          | integer     | primary key           |
-| img         | string(255) | not null              |
-| user_id     | integer     | not null, foreign key |
-| mimetype    | string(255) |                       |
-| caption     | string(200) |                       |
-| created_at  | timestamp   | not null              |
-| updated_at  | timestamp   | not null              |
+| Column Name | Data type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key           |
+| content     |           | not null              |
+| user_id     | integer   | not null, foreign key |
+| image_id    | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 * `comment` belongs to one `user_id`
 * `comment` belongs to one `image_id`
 
