@@ -30,14 +30,14 @@
 
 ## `comments` 
 
-| Column Name | Data type | Details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key           |
-| content     |           | not null              |
-| user_id     | integer   | not null, foreign key |
-| image_id    | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| Column Name | Data type  | Details               |
+|-------------|------------|-----------------------|
+| id          | integer    | primary key           |
+| content     | string(300)| not null              |
+| user_id     | integer    | not null, foreign key |
+| image_id    | integer    | not null, foreign key |
+| created_at  | datetime   | not null              |
+| updated_at  | datetime   | not null              |
 * `comment` belongs to one `user_id`
 * `comment` belongs to one `image_id`
 
