@@ -15,8 +15,8 @@
   - `POST /api/comments/user/<int:user_id>/<int:image_id>`
 - View all comments for a specific photo
   - `GET /api/comments/image/<int:image_id>`
-- View a comment by a specific user on a specific photo
-  - `GET /api/comments/user/<int:user_id>/<int:image_id>`
+- View comments by a specific user on a specific photo
+  - `GET /api/comments/user/<int:image_id>`
 - Edit a comment by a specific user on a specific photo
   - `PUT /api/comments/<int:comment_id>`
 - Delete a comment by a specific user on a specific photo
