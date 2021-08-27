@@ -8,7 +8,7 @@
 
 ## Deploy for the first time
 - As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
-  - [ ] The cloned starter app has been deployed to Heroku.
+  - [x] The cloned starter app has been deployed to Heroku.
 
 ## Create About Links on the Home Page
 - As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project.
