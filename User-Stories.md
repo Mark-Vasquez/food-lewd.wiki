@@ -24,7 +24,7 @@
 
 **Viewing Comments**
 - As a user, I want to be able to view all the comments I posted on my profile page and home feed
-  - [ ] When I'm on the `/images` route I can my comments on any of the images I commented on
+  - [ ] When I'm on the `/images` route I can view my comments on any of the images I commented on
   - [ ] When I'm on `/images/:imageId` route I can see my posted comment on that specific image
 
 **Updating Comments**
