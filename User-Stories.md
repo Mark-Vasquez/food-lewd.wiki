@@ -29,8 +29,8 @@
 
 **Updating Comments**
 - As a user, I want to edit my comment on any of the images I have already commented on so that I can change my mind on what I wanted to write
-  - When I'm on the `/images` page, I can edit a comment I have made on each individual posted image container by clicking an edit button and a popup edit form will appear
-  - When I'm on the `/images/:imageId` page,  I can edit a comment I have made on the image by clicking an edit button and a popup edit form will appear
+  - [ ] When I'm on the `/images` page, I can edit a comment I have made on each individual posted image container by clicking an edit button and a popup edit form will appear
+  - [ ] When I'm on the `/images/:imageId` page,  I can edit a comment I have made on the image by clicking an edit button and a popup edit form will appear
 
 **Deleting Comments**
 - As a user, I want to delete my comment on any of the images I have already commented on so that I can change my mind on if I wanted to comment or not
