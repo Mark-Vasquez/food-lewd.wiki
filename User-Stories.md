@@ -19,8 +19,8 @@
 
 **Posting a Comment**
 - As a user, I want to comment on any of the images from the website so that I can interact with what other users have shared
-  - When I'm on the `/images` page, I can post a comment on each individual posted image container
-  - When I'm on the `/images/:imageId` page, I can post a comment on the image
+  - [ ] When I'm on the `/images` page, I can post a comment on each individual posted image container
+  - [ ] When I'm on the `/images/:imageId` page, I can post a comment on the image
 
 **Viewing Comments**
 - As a user, I want to be able to view all the comments I posted on my profile page and home feed
