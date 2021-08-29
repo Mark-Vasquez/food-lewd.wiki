@@ -12,7 +12,7 @@
 
 ## Comments
 - Post a comment by a specific user on a specific photo
-  - `POST /api/comments/user/<int:user_id>/<int:image_id>`
+  - `POST /api/comments/image/<int:image_id>`
 - View all comments for a specific photo
   - `GET /api/comments/image/<int:image_id>`
 - Edit a comment by a specific user on a specific photo
