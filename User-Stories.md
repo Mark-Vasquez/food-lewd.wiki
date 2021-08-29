@@ -19,8 +19,8 @@
 
 **Posting a Comment**
 - As a user, I want to comment on any of the images from the website so that I can interact with what other users have shared
-  - [ ] When I'm on the `/images` page, I can post a comment on each individual posted image container
-  - [ ] When I'm on the `/images/:imageId` page, I can post a comment on the image
+  - [x] When I'm on the `/images` page, I can post a comment on each individual posted image container
+  - [x] When I'm on the `/images/:imageId` page, I can post a comment on the image
 
 **Viewing Comments**
 - As a user, I want to be able to view all the comments I posted on my profile page and home feed
@@ -29,8 +29,8 @@
 
 **Updating Comments**
 - As a user, I want to edit my comment on any of the images I have already commented on so that I can change my mind on what I wanted to write
-  - [x] When I'm on the `/images` page, I can edit a comment I have made on each individual posted image container by clicking an edit button and a popup edit form will appear
-  - [x] When I'm on the `/images/:imageId` page,  I can edit a comment I have made on the image by clicking an edit button and a popup edit form will appear
+  - [ ] When I'm on the `/images` page, I can edit a comment I have made on each individual posted image container by clicking an edit button and a popup edit form will appear
+  - [ ] When I'm on the `/images/:imageId` page,  I can edit a comment I have made on the image by clicking an edit button and a popup edit form will appear
 
 **Deleting Comments**
 - As a user, I want to delete my comment on any of the images I have already commented on so that I can change my mind on if I wanted to comment or not
