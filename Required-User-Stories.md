@@ -25,12 +25,12 @@
 
 ## Login Functionality
 - As a User, I want to login with my previously created account so I can use the website. **Acceptance Criteria**
-  - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
-  - [ ] When clicking the link/button the user is redirected to a login form.
-  - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.
-  - [ ] A message is displayed to the user indicating that the user has successfully logged in (optional)
-  - [ ] The user is redirected to an appropriate page (determined by the developer)
-  - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar.
+  - [x] A link/button appears in the navigation for Log In (only when not already logged in)
+  - [x] When clicking the link/button the user is redirected to a login form.
+  - [x] After filling out the form with username and password and clicking a Login button the user is logged in.
+  - [x] A message is displayed to the user indicating that the user has successfully logged in (optional)
+  - [x] The user is redirected to an appropriate page (determined by the developer)
+  - [x] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar.
 
 ## Error handling Complete
 - As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application.
