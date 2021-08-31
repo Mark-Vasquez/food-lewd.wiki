@@ -34,10 +34,10 @@
 
 ## Error handling Complete
 - As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application.
-  - [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails.
-  - [ ] (Log In) A message is displayed to the end user indicating which fields are invalid.
-  - [ ] (Sign Up) If the username/email already exists, the signup form fails
-  - [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid.
+  - [x] (Log In) If the username/password combination is wrong, or the user does not exist the login fails.
+  - [x] (Log In) A message is displayed to the end user indicating which fields are invalid.
+  - [x] (Sign Up) If the username/email already exists, the signup form fails
+  - [x] (Sign Up) A message is displayed to the end user indicating which fields are invalid.
 
 ## Logout Functionality Complete
 - As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission.
