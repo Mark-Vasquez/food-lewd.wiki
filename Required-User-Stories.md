@@ -16,12 +16,12 @@
 
 ## Sign Up Functionality
 - As a User, I want to create an account so I can use the website.
-  - [ ] A link/button appears in the navigation for Sign Up (only when not already logged in)
-  - [ ] When clicking the link/button the user is redirected to a sign up form.
-  - [ ] After filling out the form and clicking a Submit button an account is created.
-  - [ ] A message is displayed to the user indicating that the account has been created. (optional)
-  - [ ] The user is redirected to an appropriate page (determined by the developer)
-  - [ ] The user has some indication that the user is now logged in.
+  - [x] A link/button appears in the navigation for Sign Up (only when not already logged in)
+  - [x] When clicking the link/button the user is redirected to a sign up form.
+  - [x] After filling out the form and clicking a Submit button an account is created.
+  - [x] A message is displayed to the user indicating that the account has been created. (optional)
+  - [x] The user is redirected to an appropriate page (determined by the developer)
+  - [x] The user has some indication that the user is now logged in.
 
 ## Login Functionality
 - As a User, I want to login with my previously created account so I can use the website. **Acceptance Criteria**
