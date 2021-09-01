@@ -48,11 +48,11 @@
 
 ## Demo Login Functionality Complete
 - As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.
-  - [ ] A link/button appears in the navigation form and/or Login Form titled “Demo Login” (only when logged out)
-  - [ ] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form.
-  - [ ] The user is redirected as if they successfully completed the Log In form.
+  - [x] A link/button appears in the navigation form and/or Login Form titled “Demo Login” (only when logged out)
+  - [x] When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form.
+  - [x] The user is redirected as if they successfully completed the Log In form.
 
 ## Auth Styling Complete
 - As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided.
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes.
-  - [ ] Sign up and Login forms have been styled appropriately.
+  - [x] Sign up and Login forms have been styled appropriately.
