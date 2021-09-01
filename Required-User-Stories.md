@@ -4,7 +4,7 @@
 
 ## Replace default favicon File
 - As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
-  - [ ] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator
+  - [x] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator
 
 ## Deploy for the first time
 - As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently.
