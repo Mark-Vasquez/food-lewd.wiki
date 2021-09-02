@@ -12,7 +12,7 @@
 
 ## Create About Links on the Home Page
 - As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project.
-  - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application
+  - [x] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application
 
 ## Sign Up Functionality
 - As a User, I want to create an account so I can use the website.
