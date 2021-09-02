@@ -1,6 +1,6 @@
 ## Replace default README File
 - As a Project Manager, I want to see a completed Readme file so that I can understand more about your project.
-  - [ ] Readme located at the root of your project has been updated with info from the wiki. See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example.
+  - [x] Readme located at the root of your project has been updated with info from the wiki. See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example.
 
 ## Replace default favicon File
 - As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs.
